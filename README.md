@@ -1,4 +1,6 @@
-# Presbyterian Children's Ministry
+# Presbyterian Children's Ministry (older version)
+
+> This is the earlier website. The current one is [presby-kids-hub](https://github.com/joshuir/presby-kids-hub). This repository gets security updates only.
 
 A responsive children's ministry website built with **Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, GSAP and Supabase**.
 
@@ -66,3 +68,7 @@ supabase/schema.sql      tables, RLS policies, rate limits, storage rules, feed 
 ## Accessibility & performance
 
 Semantic landmarks, skip link, visible focus states, labelled forms with inline errors, 44 px touch targets, keyboard-operable menus, reaction picker and lightbox (focus-trapped, arrow keys, swipe). All motion is GSAP-driven and disabled for `prefers-reduced-motion`. Pages are statically generated, illustrations are inline SVG, and the Supabase client is only loaded when a form is submitted. Each page has its own title, description and canonical URL; `sitemap.xml`, `robots.txt` and JSON-LD (Church, LearningResource) are generated.
+
+## Licence
+
+All rights reserved. See [LICENSE](LICENSE). The church's name, crest and content belong to the church.
